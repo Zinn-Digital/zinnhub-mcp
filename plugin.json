@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "zinn-hub",
+  "displayName": "Zinn Hub",
+  "version": "1.0.0",
+  "description": "Hire freelancers, buy SEO, marketing and tech services, and buy or sell websites, domains and businesses from your AI assistant. Sellers manage listings, orders and messages too.",
+  "logo": "assets/icon-512.png",
+  "suggestedPrompts": [
+    "Find 5 link-building services under $200 with top reviews and compare them",
+    "Find .com domains for sale under $200 with DR 20 or more",
+    "Check my open orders and reply to my seller that the brief is attached"
+  ],
+  "author": {
+    "name": "Zinn Digital Ltd",
+    "url": "https://zinnhub.com"
+  },
+  "homepage": "https://zinnhub.com/mcp/"
+}
