@@ -1,0 +1,11 @@
+{
+  "name": "dsh-zinnhub",
+  "version": "1.0.1",
+  "description": "Zinn Hub connector for DeepSeek Harness: search services, freelancers, projects, jobs, websites and domains on zinnhub.com from your agent.",
+  "license": "MIT",
+  "homepage": "https://zinnhub.com/mcp/",
+  "repository": { "type": "git", "url": "git+https://github.com/Zinn-Digital/zinnhub-mcp.git" },
+  "keywords": ["dsh-plugin", "mcp", "zinnhub"],
+  "files": ["cordis.patch.yml"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

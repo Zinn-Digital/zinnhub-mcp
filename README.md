@@ -40,6 +40,15 @@ gemini extensions install https://github.com/Zinn-Digital/zinnhub-mcp
 
 Then ask, for example: "Find 5 link-building services under $200 on Zinn Hub and compare them." Searching needs no account; run `/mcp auth zinnhub` to sign in. Gemini CLI is Google's tool for Gemini Code Assist Standard and Enterprise and for API key users.
 
+## DeepSeek Harness
+
+```sh
+npx @deepseek-ai/dsh plugin --profile web add github:Zinn-Digital/zinnhub-mcp
+npx @deepseek-ai/dsh web
+```
+
+This adds the Zinn Hub server to the web and desktop profiles. You can also add it by hand: in Plugins, turn on the experimental Connectors tab, choose Add MCP server, and enter `https://zinnhub.com/mcp`. Searching needs no account. DeepSeek Harness is a developer preview, so these steps may change.
+
 ## Setup
 
 See [docs/setup.md](docs/setup.md) for Claude, ChatGPT, Cursor and VS Code.

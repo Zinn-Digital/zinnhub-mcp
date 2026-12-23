@@ -1,0 +1,8 @@
+# DeepSeek Harness bundle: adds the Zinn Hub MCP server (web and desktop profiles).
+- insert:
+    - id: mcp-server-zinnhub
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: zinnhub
+        transport: streamable-http
+        url: https://zinnhub.com/mcp
