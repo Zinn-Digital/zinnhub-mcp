@@ -1,0 +1,10 @@
+{
+  "name": "zinnhub",
+  "version": "1.0.0",
+  "mcpServers": {
+    "zinnhub": {
+      "httpUrl": "https://zinnhub.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

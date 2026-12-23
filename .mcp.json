@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zinnhub": {
+      "type": "http",
+      "url": "https://zinnhub.com/mcp"
+    }
+  }
+}

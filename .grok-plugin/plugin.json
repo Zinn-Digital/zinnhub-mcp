@@ -1,0 +1,9 @@
+{
+  "name": "zinn-hub",
+  "version": "1.0.0",
+  "description": "Search services, freelancers, projects, jobs, websites and domains for sale on Zinn Hub. Searching needs no account; signed-in members can follow orders and message sellers.",
+  "author": { "name": "Zinn Digital Ltd", "url": "https://zinnhub.com" },
+  "homepage": "https://zinnhub.com/mcp/",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}

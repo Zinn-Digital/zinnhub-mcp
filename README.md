@@ -49,6 +49,18 @@ npx @deepseek-ai/dsh web
 
 This adds the Zinn Hub server to the web and desktop profiles. You can also add it by hand: in Plugins, turn on the experimental Connectors tab, choose Add MCP server, and enter `https://zinnhub.com/mcp`. Searching needs no account. DeepSeek Harness is a developer preview, so these steps may change.
 
+## Qwen Code
+
+```sh
+qwen extensions install https://github.com/Zinn-Digital/zinnhub-mcp
+```
+
+Searching needs no account.
+
+## Grok Build
+
+The plugin files are `.grok-plugin/plugin.json` and `.mcp.json`. You can also add `https://zinnhub.com/mcp` as a custom connector in Grok.
+
 ## Setup
 
 See [docs/setup.md](docs/setup.md) for Claude, ChatGPT, Cursor and VS Code.
