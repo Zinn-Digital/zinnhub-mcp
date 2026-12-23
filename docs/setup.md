@@ -45,3 +45,17 @@ gemini extensions install https://github.com/Zinn-Digital/zinnhub-mcp
 ```
 
 Check with `/mcp` that `zinnhub` is connected. To sign in, run `/mcp auth zinnhub` and approve the sign-in page.
+
+## Antigravity
+
+Add to `~/.gemini/config/mcp_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "zinnhub": { "serverUrl": "https://zinnhub.com/mcp" }
+  }
+}
+```
+
+This repository is also an Antigravity plugin (`plugin.json` and `mcp_config.json`), which connects to the directory profile.
