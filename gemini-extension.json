@@ -4,7 +4,8 @@
   "description": "Zinn Hub: hire freelancers, buy SEO, marketing and tech services, and buy or sell websites, domains and businesses from your AI assistant.",
   "mcpServers": {
     "zinnhub": {
-      "httpUrl": "https://zinnhub.com/mcp"
+      "url": "https://zinnhub.com/mcp",
+      "type": "http"
     }
   },
   "contextFileName": "GEMINI.md"
