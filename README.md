@@ -32,6 +32,14 @@ Sign-in uses OAuth 2.0. Your assistant opens a Zinn Hub consent page; you approv
 - Check my open orders and reply to my seller that the brief is attached.
 - Launch my product on Zinn Hub tomorrow.
 
+## Gemini CLI
+
+```
+gemini extensions install https://github.com/Zinn-Digital/zinnhub-mcp
+```
+
+Then ask, for example: "Find 5 link-building services under $200 on Zinn Hub and compare them." Searching needs no account; run `/mcp auth zinnhub` to sign in. Gemini CLI is Google's tool for Gemini Code Assist Standard and Enterprise and for API key users.
+
 ## Setup
 
 See [docs/setup.md](docs/setup.md) for Claude, ChatGPT, Cursor and VS Code.

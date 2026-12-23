@@ -37,3 +37,11 @@ Add to `.vscode/mcp.json` (or run "MCP: Add Server" and choose HTTP):
 ```
 
 Start the server from the editor and approve the sign-in page.
+
+## Gemini CLI
+
+```
+gemini extensions install https://github.com/Zinn-Digital/zinnhub-mcp
+```
+
+Check with `/mcp` that `zinnhub` is connected. To sign in, run `/mcp auth zinnhub` and approve the sign-in page.
